@@ -1,11 +1,16 @@
-'use client';
-
-import {useState, useEffect} from "react"
+"use client";
+import Features from "@/components/Features"
+import Hero from "@/components/HeroSection"
+import Scanner from "@/components/Scanner"
+import Footer from "@/components/Footer"
 
 export default function Home(){
   return (
     <>
-    <h1>Hello World</h1>
+    <Hero />
+    <Scanner />
+    <Features />
+    <Footer />
     </>
   )
 }
